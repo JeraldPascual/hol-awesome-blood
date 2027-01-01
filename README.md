@@ -404,6 +404,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) - Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.
 - [Plasmin](https://github.com/ebastos/plasmin) - BitTorrent client with a CLI, background daemon, browser UI, Mainline DHT, and a qBittorrent-compatible Web API v2, written in Blood.
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.
+- [sift](https://github.com/JeraldPascual/sift) - Fuzzy finder for piped stdin and directory listings written in Blood, with ranked scoring, non-interactive filtering, and prebuilt Windows releases.
 - [switcher](https://github.com/theoryzhenkov/repo.switcher) - Keyboard-driven floating switcher for Zellij sessions, windows, projects, and apps on macOS, built on Ghostty and AeroSpace.
 - [Switchyard](https://github.com/aadct/switchyard) - Loopback TCP/HTTP chaos proxy written in Blood 0.0.25 with a live railway-interlocking web panel (pre-alpha, local-dev only, no TLS).
 - [tahlil](https://github.com/AhmetSIRIM/tahlil) - Checks the Blood version and the locked packages of a project against advisories published on GitHub, and shows what the packages may do.
