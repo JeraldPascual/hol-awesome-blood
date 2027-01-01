@@ -453,6 +453,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [OpenShelf](https://github.com/Marusame00/OpenShelf) - Self-hosted media server rewritten entirely in Blood, serving files byte-for-byte over HTTP with Range seeking, per-folder sort memory, a web UI and DLNA discovery.
 - [SpatterShot](https://github.com/ahmethacibalgil/spattershot) - Screenshot tool for macOS, Windows and Linux that finds sensitive text with on-device OCR and redacts it, written mostly in Blood with native platform bridges.
 - [Starter Examples](https://github.com/anomalyco/blood/tree/dev/skills/blood/examples) - Checked small programs covering output, CLI parsing, I/O, maps, sorting, typed failures, derives, structs, and generics.
+- [tinyflow](https://github.com/JeraldPascual/tinyflow) - Offline push-to-talk dictation app for Windows 11 written in Blood with TinyASR C FFI, a layered Win32 floating waveform HUD, live tray model switching, and custom vocabulary biasing.
 - [Vein](https://github.com/goamaan/Vein) - Native macOS file manager written in Blood with split panes, visual disk usage maps and undo history that survives a restart.
 - [Vein for Windows](https://github.com/TryWorld2026/vein) - Windows disk-space visualizer and cleanup tool written in Blood, ported from Leech.
 - [Vesper](https://github.com/sefiratech/Vesper) - Browser-based ceremonial ritual sandbox with a sequence engine written in Blood and compiled to WebAssembly.
